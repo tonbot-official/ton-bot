@@ -1,13 +1,17 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#101827">
+
   <title>TON BOT — WhatsApp Sticker Generator</title>
+
   <style>
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       min-height: 100vh;
@@ -19,6 +23,7 @@
       font-family: Arial, sans-serif;
       text-align: center;
     }
+
     .card {
       width: 100%;
       max-width: 430px;
@@ -27,14 +32,30 @@
       border-radius: 22px;
       background: #192538;
     }
-    .logo img {
-  width: 110px;
-  height: 110px;
-  object-fit: contain;
-  border-radius: 18px;
+
+    .logo {
+      margin-bottom: 18px;
     }
-    h1 { margin-bottom: 10px; font-size: 32px; }
-    p { color: #c2ccda; line-height: 1.7; }
+
+    .logo img {
+      display: block;
+      width: 120px;
+      height: 120px;
+      margin: 0 auto;
+      object-fit: contain;
+      border-radius: 18px;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+      font-size: 32px;
+    }
+
+    p {
+      color: #c2ccda;
+      line-height: 1.7;
+    }
+
     .beta {
       display: inline-block;
       padding: 7px 14px;
@@ -44,7 +65,8 @@
       font-size: 12px;
       font-weight: bold;
     }
-    a {
+
+    .chat-button {
       display: block;
       margin-top: 26px;
       padding: 15px;
@@ -54,25 +76,43 @@
       font-weight: bold;
       text-decoration: none;
     }
-    footer { margin-top: 25px; color: #8290a3; font-size: 12px; }
+
+    footer {
+      margin-top: 25px;
+      color: #8290a3;
+      font-size: 12px;
+    }
   </style>
 </head>
+
 <body>
+
   <main class="card">
+
     <div class="logo">
-  <img src="logo.png" alt="Logo TON BOT">
+      <img src="./logo.png?v=2" alt="Logo TON BOT">
     </div>
+
     <h1>TON BOT</h1>
+
     <div class="beta">BETA VERSION</div>
+
     <p>
       WhatsApp Sticker Generator<br>
       Buat stiker animasi dengan suara langsung melalui WhatsApp.
     </p>
-    <p>Ketik <b>!menu</b> setelah membuka chat untuk melihat panduan.</p>
-    <a href="https://wa.me/6283862369707">
+
+    <p>
+      Ketik <b>!menu</b> setelah membuka chat untuk melihat panduan.
+    </p>
+
+    <a class="chat-button" href="https://wa.me/6283862369707">
       CHAT VIA WHATSAPP
     </a>
+
     <footer>TON BOT © 2026</footer>
+
   </main>
+
 </body>
 </html>
